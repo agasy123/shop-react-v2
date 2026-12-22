@@ -556,28 +556,41 @@ form input[type="radio"] {
 
 /* Responsive Design - Mobile */
 @media (max-width: 768px) {
+  body {
+    padding-top: 0;
+  }
+
+  header {
+    position: relative;
+  }
+
   nav {
     flex-direction: column;
-    padding: 16px;
-    gap: 16px;
+    padding: 12px;
+    gap: 8px;
   }
   
-  ul {
-    flex-direction: column;
-    gap: 12px;
-  }
-  
-  li {
+  nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
     width: 100%;
+    gap: 4px;
+  }
+  
+  nav li {
+    min-width: 0;
+    max-width: 100%;
     justify-content: center;
   }
   
-  li > a {
-    padding: 12px 16px;
+  nav li > a {
+    padding: 8px 10px;
   }
   
   #logo-text {
-    font-size: 1.2rem;
+    max-width: 100%;
+    font-size: 1.1rem;
     text-align: center;
   }
   
